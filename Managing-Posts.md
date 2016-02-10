@@ -21,7 +21,7 @@
 
     - $idPost is the Post id;
     - $text is the Post text;
-    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to update it. If not, a PermissionsException will be thrown.
+    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to update the Post. If not, a PermissionsException will be thrown.
 
 **Delete a Post**
 
@@ -29,4 +29,4 @@
 
     - $idPost is the Post id;
     - $text is the Post text;
-    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to delete it. If not, a PermissionsException will be thrown.
+    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to delete the Post. If not, a PermissionsException will be thrown.
