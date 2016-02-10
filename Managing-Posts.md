@@ -1,4 +1,4 @@
-To create a new Post use the `createPost()` method
+**Create a new Post**
 
     MessageBoard::createPost(MbUserInterface $user, MbUserInterface $poster = null, $categoryId = null, 
         $text, $banCheck = true) 
@@ -9,6 +9,24 @@ To create a new Post use the `createPost()` method
      - $text is the text of the message;
      - $banCheck states if a ban check on the poster user will be performed.  
 
-Use the `getPost($idPost)`, `updatePost($idPost, $text, MbUserInterface $user = null)` and the `deletePost($idPost, MbUserInterface $user = NULL)` methods to respectively retrieve, update and delete a Post.  
+**Retrieve a Post**
 
-In the `updatePost` and `deletePost` methods, you can specify a User as second parameter. The system will check if the user has the rights (i.e. owns the Post or he/she has proper permissions (see below)) to update / delete it. If not, it will rise a PermissionsException.
+    MessageBoard::getPost($idPost)
+    
+    - $idPost is the Post id.
+
+**Update a Post**
+
+    MessageBoard::updatePost($idPost, $text, MbUserInterface $user = null)` and the `deletePost($idPost, MbUserInterface $user = NULL)
+
+    - $idPost is the Post id;
+    - $text is the Post text;
+    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to update it. If not, a PermissionsException will be thrown.
+
+**Delete a Post**
+
+    MessageBoard::deletePost($idPost, MbUserInterface $user = NULL)
+
+    - $idPost is the Post id;
+    - $text is the Post text;
+    - if $user is specified, a check will be performed if the user has the rights (i.e. owns the Post or has proper permissions (see Permissions chapter)) to delete it. If not, a PermissionsException will be thrown.
