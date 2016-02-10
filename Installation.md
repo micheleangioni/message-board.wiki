@@ -14,6 +14,8 @@ and the MessageBoard facades in the aliases array
     'MbPermissions' => 'MicheleAngioni\MessageBoard\Facades\MbPermissions',
     'MessageBoard' => 'MicheleAngioni\MessageBoard\Facades\MessageBoard'
 
+The `MessageBoard` Facade is provided with all main methods you need to efficiently use the Message Board.
+
 You can now run migrations and seeding through `php artisan migrate --path="database/migrations/messageboard"` and `php artisan db:seed --class="MessageBoardSeeder"` and you are done.
 
 **N.B** : Message Board needs [MicheleAngioni/Support](https://github.com/micheleangioni/support)'s Helpers facade to work, so be sure to register it as well in the `app.php` file under the aliases array as
