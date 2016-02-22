@@ -16,4 +16,5 @@
 * [[Notifications Configuration]]
 * [[Managing Notifications]]
 * [[Notifications after Message Board events]]
+* [[Notifications Events]]
 
