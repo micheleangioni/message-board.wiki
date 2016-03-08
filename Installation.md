@@ -7,7 +7,7 @@ Then publish the Message Board config and lang files through the artisan command
   
 Then add the Message Board Service Provider in the `app.php` config file, under the providers array
 
-    'MicheleAngioni\MessageBoard\MessageBoardServiceProvider'
+    'MicheleAngioni\MessageBoard\Providers\MessageBoardServiceProvider'
 
 and the MessageBoard facades in the aliases array
 
