@@ -18,3 +18,10 @@
 * [[Notifications after Message Board events]]
 * [[Notifications Events]]
 
+**API**
+* [[API Introduction]]
+* [[API Configuration]]
+* [[API Authentication]]
+* [[API Posts Endpoints]]
+* [[API Comments Endpoints]]
+* [[API Notifications Endpoints]]
