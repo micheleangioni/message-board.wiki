@@ -1,6 +1,6 @@
 Message Board can be installed through Composer. First of all include
 
-    "michele-angioni/message-board": "~1.0"
+    "michele-angioni/message-board": "~2.0"
     
 into your composer.json and run `composer update` or `composer install`.  
 Then publish the Message Board config and lang files through the artisan command `php artisan vendor:publish`. It will create the `ma_messageboard.php` file in your config directory.
